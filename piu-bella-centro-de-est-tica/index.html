@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Piu Bella Centro de Estética - Servicios profesionales de depilación en San Francisco, Córdoba. Piel suave y resultados duraderos. ¡Agendá tu turno por WhatsApp!">
+    <meta name="theme-color" content="#db2777">
+    <title>Piu Bella Centro de Estética | Depilación Profesional en San Francisco, Córdoba</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            200: '#fbcfe8',
+                            300: '#f9a8d4',
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                            700: '#be185d',
+                            800: '#9d174d',
+                            900: '#831843',
+                        },
+                        accent: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            200: '#fed7aa',
+                            300: '#fdba74',
+                            400: '#fb923c',
+                            500: '#f97316',
+                            600: '#ea580c',
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 2px 15px -3px rgba(219, 39, 119, 0.1), 0 10px 20px -2px rgba(219, 39, 119, 0.04)',
+                        'card': '0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.01)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; }
+        .hero-bg { background-image: linear-gradient(rgba(22, 22, 22, 0.55), rgba(22, 22, 22, 0.65)), url('https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80'); background-size: cover; background-position: center; background-attachment: fixed; }
+        @media (max-width: 768px) { .hero-bg { background-attachment: scroll; } }
+        .btn-primary { transition: all 0.3s ease; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(219, 39, 119, 0.4); }
+        .btn-primary:active { transform: translateY(0); }
+        .service-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .service-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+        .whatsapp-float { animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        @keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
+        .review-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(8px); border: 1px solid rgba(219, 39, 119, 0.1); }
+    </style>
+</head>
+<body class="font-body text-gray-800 antialiased">
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/543564413859?text=Hola%20Piu%20Bella%2C%20quiero%20informaci%C3%B3n%20y%20sacar%20turno%20para%20depilaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="whatsapp-float fixed bottom-6 right-6 z-50 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-shadow duration-300 focus:outline-none focus:ring-4 focus:ring-green-300" aria-label="Contactar por WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-9 w-9 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a19.79 19.79 0 01-4.885-1.515.074.074 0 01-.015-.015c0-.32.09-.52.269-.711a.13.13 0 01.039-.016.127.127 0 01.048 0c.134.133.297.347.47.52.134.174.197.372.198.57 0 .173-.062.347-.198.52-.223.272-.594.589-1.075.808-.612.26-1.075.372-1.248.398-.174.013-.372-.024-.596-.223-.32-.3-.47-.589-.57-.761a36.58 36.58 0 01-.174-1.248c0-.52.208-1.248.57-1.666.297-.3.792-.733 1.388-1.19.372-.274.744-.553 1.04-.816.297-.262.57-.498.816-.733.243-.233.497-.51.67-.873.149-.297.208-.52.173-.712-.049-.29-.32-.467-.711-.467-.208 0-.416.012-.67.048-.223.024-.52.161-.83.42-.63.533-.868 1.463-.898 1.686-.03.224-.074.448-.118.67-.048.223-.197.398-.498.57-.298.149-.67.223-1.095.174-.424-.048-.792-.236-.995-.42-.197-.174-.394-.372-.596-.57l-.673-1.66c-.273-.54-.118-.916.198-1.165.273-.223.618-.372.94-.372.298 0 .57.149.768.372.209.223.348.64.448 1.094.099.447.099.867.05.994-.063.125-.272.298-.617.498-.374.224-.873.372-1.39.372-.534 0-.995-.212-1.307-.54-.372-.32-.64-.719-.71-.995-.06-.28-.04-.47.075-.645.208-.297.62-.847 1.196-1.595.57-.747 1.38-1.37 2.273-1.843.447-.234.84-.38 1.18-.488.372-.123.717-.197 1.01-.197.324 0 .62.087.873.273.273.174.52.399.743.673.224.274.37.574.448.94.074.347-.012.833-.348 1.293-.307.417-.816.772-1.268 1.094-.62.448-.967.994-1.04 1.462-.074.47-.087.994-.025 1.49.074.597.273 1.194.62 1.74.3.547.71.994 1.165 1.413.417.417.772.719 1.04.94.272.224.52.372.743.47.223.112.447.186.67.223.335.063.994-.037 1.843-1.016 1.074-1.273 1.612-3.074 1.612-4.414 0-.15-.012-.324-.025-.47zm-2.318-12.44C7.058.08 2.29 4.803.088 9.956a.24.24 0 00-.01.106v.23c0 5.2 4.8 9.36 10.6 9.28.54 0 .96-.46.88-.96a16.8 16.8 0 001.44-6.3c0-.72-.56-1.28-1.24-1.28-.64 0-1.2.56-1.24 1.28a13.2 13.2 0 010 5.06c0 3.2-2.6 5.8-5.74 5.8-3.2 0-5.78-2.6-5.74-5.8a14.6 14.6 0 014.3-10.84c.48-.64 0-1.44-.8-1.44-.68 0-1.28.56-1.28 1.2z"/></svg>
+    </a>
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-b border-brand-100 transition-all duration-300">
+        <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Navegación principal">
+            <div class="flex h-16 items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-500 to-brand-600 flex items-center justify-center shadow-soft">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.734-.988-2.386l-.548-.547z"/></svg>
+                    </div>
+                    <span class="font-heading text-xl font-bold text-brand-700">Piu Bella</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#servicios" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Servicios</a>
+                    <a href="#confianza" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Reseñas</a>
+                    <a href="#contacto" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Contacto</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="https://wa.me/543564413859?text=Hola%20Piu%20Bella%2C%20quiero%20informaci%C3%B3n%20y%20sacar%20turno%20para%20depilaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="hidden sm:flex items-center gap-2 px-5 py-2.5 bg-brand-600 text-white font-semibold rounded-full shadow-soft hover:bg-brand-700 hover:shadow-lg transition-all duration-300 btn-primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a19.79 19.79 0 01-4.885-1.515.074.074 0 01-.015-.015c0-.32.09-.52.269-.711a.13.13 0 01.039-.016.127.127 0 01.048 0c.134.133.297.347.47.52.134.174.197.372.198.57 0 .173-.062.347-.198.52-.223.272-.594.589-1.075.808-.612.26-1.075.372-1.248.398-.174.013-.372-.024-.596-.223-.32-.3-.47-.589-.57-.761a36.58 36.58 0 01-.174-1.248c0-.52.208-1.248.57-1.666.297-.3.792-.733 1.388-1.19.372-.274.744-.553 1.04-.816.297-.262.57-.498.816-.733.243-.233.497-.51.67-.873.149-.297.208-.52.173-.712-.049-.29-.32-.467-.711-.467-.208 0-.416.012-.67.048-.223.024-.52.161-.83.42-.63.533-.868 1.463-.898 1.686-.03.224-.074.448-.118.67-.048.223-.197.398-.498.57-.298.149-.67.223-1.095.174-.424-.048-.792-.236-.995-.42-.197-.174-.394-.372-.596-.57l-.673-1.66c-.273-.54-.118-.916.198-1.165.273-.223.618-.372.94-.372.298 0 .57.149.768.372.209.223.348.64.448 1.094.099.447.099.867.05.994-.063.125-.272.298-.617.498-.374.224-.873.372-1.39.372-.534 0-.995-.212-1.307-.54-.372-.32-.64-.719-.71-.995-.06-.28-.04-.47.075-.645.208-.297.62-.847 1.196-1.595.57-.747 1.38-1.37 2.273-1.843.447-.234.84-.38 1.18-.488.372-.123.717-.197 1.01-.197.324 0 .62.087.873.273.273.174.52.399.743.673.224.274.37.574.448.94.074.347-.012.833-.348 1.293-.307.417-.816.772-1.268 1.094-.62.448-.967.994-1.04 1.462-.074.47-.087.994-.025 1.49.074.597.273 1.194.62 1.74.3.547.71.994 1.165 1.413.417.417.772.719 1.04.94.272.224.52.372.743.47.223.112.447.186.67.223.335.063.994-.037 1.843-1.016 1.074-1.273 1.612-3.074 1.612-4.414 0-.15-.012-.324-.025-.47z"/></svg>
+                        Agendar Turno
+                    </a>
+                    <button type="button" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-brand-500" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-white border-t border-brand-100 px-4 py-4" id="mobile-menu" role="navigation" aria-label="Menú móvil">
+            <a href="#servicios" class="block py-2 text-gray-600 hover:text-brand-600 font-medium">Servicios</a>
+            <a href="#confianza" class="block py-2 text-gray-600 hover:text-brand-600 font-medium">Reseñas</a>
+            <a href="#contacto" class="block py-2 text-gray-600 hover:text-brand-600 font-medium">Contacto</a>
+            <a href="https://wa.me/543564413859?text=Hola%20Piu%20Bella%2C%20quiero%20informaci%C3%B3n%20y%20sacar%20turno%20para%20depilaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="block mt-4 text-center px-5 py-3 bg-brand-600 text-white font-semibold rounded-full shadow-soft hover:bg-brand-700 transition-colors">Agendar por WhatsApp</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg relative min-h-screen flex items-center justify-center pt-16 px-4 sm:px-6 lg:px-8" aria-labelledby="hero-title">
+            <div class="mx-auto max-w-4xl text-center relative z-10">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 backdrop-blur-sm border border-brand-200 shadow-soft mb-8 text-sm font-medium text-brand-700">
+                    <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-500 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span></span>
+                    <span>Atendemos en San Francisco, Córdoba</span>
+                </div>
+                <h1 id="hero-title" class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight tracking-tight">Depilación profesional para una piel <span class="text-brand-300">suave y radiante</span></h1>
+                <p class="text-lg sm:text-xl text-white/90 mb-10 max-w-2xl mx-auto leading-relaxed">Técnicas avanzadas, productos hipoalergénicos y la calidez que tu piel merece. Resultados duraderos desde la primera sesión.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://wa.me/543564413859?text=Hola%20Piu%20Bella%2C%20quiero%20informaci%C3%B3n%20y%20sacar%20turno%20para%20depilaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto px-8 py-4 bg-brand-600 text-white font-semibold text-lg rounded-full shadow-lg hover:bg-brand-700 hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a19.79 19.79 0 01-4.885-1.515.074.074 0 01-.015-.015c0-.32.09-.52.269-.711a.13.13 0 01.039-.016.127.127 0 01.048 0c.134.133.297.347.47.52.134.174.197.372.198.57 0 .173-.062.347-.198.52-.223.272-.594.589-1.075.808-.612.26-1.075.372-1.248.398-.174.013-.372-.024-.596-.223-.32-.3-.47-.589-.57-.761a36.58 36.58 0 01-.174-1.248c0-.52.208-1.248.57-1.666.297-.3.792-.733 1.388-1.19.372-.274.744-.553 1.04-.816.297-.262.57-.498.816-.733.243-.233.497-.51.67-.873.149-.297.208-.52.173-.712-.049-.29-.32-.467-.711-.467-.208 0-.416.012-.67.048-.223.024-.52.161-.83.42-.63.533-.868 1.463-.898 1.686-.03.224-.074.448-.118.67-.048.223-.197.398-.498.57-.298.149-.67.223-1.095.174-.424-.048-.792-.236-.995-.42-.197-.174-.394-.372-.596-.57l-.673-1.66c-.273-.54-.118-.916.198-1.165.273-.223.618-.372.94-.372.298 0 .57.149.768.372.209.223.348.64.448 1.094.099.447.099.867.05.994-.063.125-.272.298-.617.498-.374.224-.873.372-1.39.372-.534 0-.995-.212-1.307-.54-.372-.32-.64-.719-.71-.995-.06-.28-.04-.47.075-.645.208-.297.62-.847 1.196-1.595.57-.747 1.38-1.37 2.273-1.843.447-.234.84-.38 1.18-.488.372-.123.717-.197 1.01-.197.324 0 .62.087.873.273.273.174.52.399.743.673.224.274.37.574.448.94.074.347-.012.833-.348 1.293-.307.417-.816.772-1.268 1.094-.62.448-.967.994-1.04 1.462-.074.47-.087.994-.025 1.49.074.597.273 1.194.62 1.74.3.547.71.994 1.165 1.413.417.417.772.719 1.04.94.272.224.52.372.743.47.223.112.447.186.67.223.335.063.994-.037 1.843-1.016 1.074-1.273 1.612-3.074 1.612-4.414 0-.15-.012-.324-.025-.47z"/></svg>
+                        Agendar mi turno ahora
+                    </a>
+                    <a href="#servicios" class="w-full sm:w-auto px-8 py-4 bg-white/10 backdrop-blur-sm border border-white/30 text-white font-semibold text-lg rounded-full hover:bg-white/20 transition-all duration-300 text-center">Ver nuestros servicios</a>
+                </div>
+                <div class="mt-16 flex flex-wrap items-center justify-center gap-8 text-white/70 text-sm">
+                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>Productos Hipoalergénicos</div>
+                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/XMLSchema" class="h-5 w-5 text-brand-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Horarios Flexibles</div>
+                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>Resultados Inmediatos</div>
+                </div>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent" aria-hidden="true"></div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="py-20 sm:py-28 lg:py-32 bg-white" aria-labelledby="servicios-title">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-brand-50 text-brand-700 text-sm font-medium mb-4">Nuestros Servicios Estrella</span>
+                    <h2 id="servicios-title" class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Especialistas en <span class="text-brand-600">depilación integral</span></h2>
+                    <p class="text-gray-600 text-lg">Trabajamos con cera tibia de baja fusión y roll-on para todo tipo de piel, garantizando higiene absoluta y mínimo dolor.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Service 1 -->
+                    <article class="service-card group bg-white rounded-2xl p-8 border border-gray-100 shadow-card hover:shadow-xl">
+                        <div class="w-14 h-14 rounded-xl bg-brand-50 flex items-center justify-center mb-6 group-hover:bg-brand-100 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.734-.988-2.386l-.548-.547z"/></svg>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-2">Depilación Facial</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Ceja, labio superior, mentón y patillas. Diseño de cejas personalizado con cera hipoalergénica para pieles sensibles.</p>
+                    </article>
+
+                    <!-- Service 2 -->
+                    <article class="service-card group bg-white rounded-2xl p-8 border border-gray-100 shadow-card hover:shadow-xl">
+                        <div class="w-14 h-14 rounded-xl bg-accent-50 flex items-center justify-center mb-6 group-hover:bg-accent-100 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-2">Depilación Corporal</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Piernas completas, medias piernas, brazos, axilas, espalda y pecho. Cera tibia de baja temperatura para mayor confort.</p>
+                    </article>
+
+                    <!-- Service 3 -->
+                    <article class="service-card group bg-white rounded-2xl p-8 border border-gray-100 shadow-card hover:shadow-xl">
+                        <div class="w-14 h-14 rounded-xl bg-green-50 flex items-center justify-center mb-6 group-hover:bg-green-100 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-2">Zonas Íntimas (Bikini)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Bikini clásico, brasileño o total. Máxima higiene, privacidad y técnica profesional para evitar irritaciones y foliculitis.</p>
+                    </article>
+
+                    <!-- Service 4 -->
+                    <article class="service-card group bg-white rounded-2xl p-8 border border-gray-100 shadow-card hover:shadow-xl">
+                        <div class="w-14 h-14 rounded-xl bg-purple-50 flex items-center justify-center mb-6 group-hover:bg-purple-100 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-2">Paquetes & Promos</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Combos pierna completa + axila, o facial + corporal. Descuentos por fidelidad y planes de mantenimiento mensual.</p>
+                    </article>
+                </div>
+
+                <div class="text-center mt-12">
+                    <a href="https://wa.me/543564413859?text=Hola%20Piu%20Bella%2C%20quiero%20conocer%20precios%20y%20promociones%20de%20depilaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-4 bg-brand-600 text-white font-semibold text-lg rounded-full shadow-soft hover:bg-brand-700 hover:shadow-lg transition-all duration-300 btn-primary">
+                        Consultar precios por WhatsApp
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust / Reviews Section -->
+        <section id="confianza" class="py-20 sm:py-28 bg-brand-50" aria-labelledby="confianza-title">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-white text-brand-700 text-sm font-medium mb-4 shadow-sm">Lo que dicen nuestras clientas</span>
+                    <h2 id="confianza-title" class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Más de <span class="text-brand-600">150 reseñas de 5 estrellas</span> en Google</h2>
+                    <p class="text-gray-600 text-lg">La confianza de San Francisco nos elige cada mes. Calidad, higiene y trato personalizado.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Review 1 -->
+                    <article class="review-card rounded-2xl p-6 shadow-card hover:shadow-xl transition-shadow">
+                        <div class="flex gap-1 mb-4" aria-label="5 de 5 estrellas">
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <p class="text-gray-700 mb-4 italic">"La mejor depilación de San Francisco. Cero dolor, piel suave por semanas y la higiene es impecable. Vengo hace 2 años y no la cambio por nada."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center text-brand-700 font-bold text-lg">MF</div>
+                            <div>
+                                <p class="font-semibold text-gray-900">María F.</p>
+                                <p class="text-sm text-gray-500">Clienta habitual - Google Maps</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Review 2 -->
+                    <article class="review-card rounded-2xl p-6 shadow-card hover:shadow-xl transition-shadow">
+                        <div class="flex gap-1 mb-4" aria-label="5 de 5 estrellas">
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <p class="text-gray-700 mb-4 italic">"Me hice la depilación masculina de espalda y pecho. Profesionalismo total, ambiente discreto y muy limpio. Resultados increíbles desde la primera vez. 100% recomendado."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-accent-100 flex items-center justify-center text-accent-700 font-bold text-lg">JR</div>
+                            <div>
+                                <p class="font-semibold text-gray-900">Julián R.</p>
+                                <p class="text-sm text-gray-500">Nuevo cliente - Google Maps</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Review 3 -->
+                    <article class="review-card rounded-2xl p-6 shadow-card hover:shadow-xl transition-shadow">
+                        <div class="flex gap-1 mb-4" aria-label="5 de 5 estrellas">
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg class="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <p class="text-gray-700 mb-4 italic">"Súper atenta con mi piel sensible. Usa cera especial y me explica los cuidados post-depilación. El diseño de cejas me quedó perfecto. Volveré seguro."</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-700 font-bold text-lg">CG</div>
+                            <div>
+                                <p class="font-semibold text-gray-900">Carla G.</p>
+                                <p class="text-sm text-gray-500">Clienta habitual - Google Maps</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="text-center mt-12">
+                    <a href="https://www.google.com/search?q=Piu+Bella+Centro+de+est%C3%A9tica+San+Francisco+C%C3%B3rdoba+rese%C3%B1as" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-white border border-brand-200 text-brand-700 font-semibold rounded-full shadow-sm hover:bg-brand-50 hover:border-brand-300 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                        Ver todas en Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA / Contact Section -->
+        <section id="contacto" class="py-20 sm:py-28 bg-gray-900 relative overflow-hidden" aria-labelledby="contacto-title">
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1598440907650-2a29f75a3a8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80')] bg-cover bg-center opacity-10" aria-hidden="true"></div>
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="text-center lg:text-left">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-brand-500/20 text-brand-300 text-sm font-medium mb-4">¿Lista para lucir una piel perfecta?</span>
+                        <h2 id="contacto-title" class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">Reservá tu turno en <span class="text-brand-400">menos de 1 minuto</span></h2>
+                        <p class="text-gray-300 text-lg mb-8 max-w-md">Sin esperas, sin llamadas incómodas. Escribinos por WhatsApp, elegí tu horario y listo. Atendemos en zona céntrica de San Francisco con estacionamiento cercano.</p>
+                        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-4 text-gray-300">
+                            <div class="flex items-center gap-3 p-4 bg-white/5 rounded-xl border border-white/10 w-full sm:w-auto">
+                                <div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+                                <div>
+                                    <p class="font-medium text-white">San Francisco, Córdoba</p>
+                                    <p class="text-sm text-gray-400">Zona céntrica - Fácil acceso</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 p-4 bg-white/5 rounded-xl border border-white/10 w-full sm:w-auto">
+                                <div class="w-10 h-10 rounded-lg bg-green-500/20 flex items-center justify-center flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a19.79 19.79 0 01-4.885-1.515.074.074 0 01-.015-.015c0-.32.09-.52.269-.711a.13.13 0 01.039-.016.127.127 0 01.048 0c.134.133.297.347.47.52.134.174.197.372.198.57 0 .173-.062.347-.198.52-.223.272-.594.589-1.075.808-.612.26-1.075.372-1.248.398-.174.013-.372-.024-.596-.223-.32-.3-.47-.589-.57-.761a36.58 36.58 0 01-.174-1.248c0-.52.208-1.248.57-1.666.297-.3.792-.733 1.388-1.19.372-.274.744-.553 1.04-.816.297-.262.57-.498.816-.733.243-.233.497-.51.67-.873.149-.297.208-.52.173-.712-.049-.29-.32-.467-.711-.467-.208 0-.416.012-.67.048-.223.024-.52.161-.83.42-.63.533-.868 1.463-.898 1.686-.03.224-.074.448-.118.67-.048.223-.197.398-.498.57-.298.149-.67.223-1.095.174-.424-.048-.792-.236-.995-.42-.197-.174-.394-.372-.596-.57l-.673-1.66c-.273-.54-.118-.916.198-1.165.273-.223.618-.372.94-.372.298 0 .57.149.768.372.209.223.348.64.448 1.094.099.447.099.867.05.994-.063.125-.272.298-.617.498-.374.224-.873.372-1.39.372-.534 0-.995-.212-1.307-.54-.372-.32-.64-.719-.71-.995-.06-.28-.04-.47.075-.645.208-.297.62-.847 1.196-1.595.57-.747 1.38-1.37 2.273-1.843.447-.234.84-.38 1.18-.488.372-.123.717-.197 1.01-.197.324 0 .62.087.873.273.273.174.52.399.743.673.224.274.37.574.448.94.074.347-.012.833-.348 1.293-.307.417-.816.772-1.268 1.094-.62.448-.967.994-1.04 1.462-.074.47-.087.994-.025 1.49.074.597.273 1.194.62 1.74.3.547.71.994 1.165 1.413.417.417.772.719 1.04.94.272.224.52.372.743.47.223.112.447.186.67.223.335.063.994-.037 1.843-1.016 1.074-1.273 1.612-3.074 1.612-4.414 0-.15-.012-.324-.025-.47z"/></svg></div>
+                                <div>
+                                    <p class="font-medium text-white">+54 3564 41-3859</p>
+                                    <p class="text-sm text-gray-400">Respuesta inmediata</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Card / Form replacement -->
+                    <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 shadow-2xl">
+                        <div class="text-center mb-6">
+                            <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-600 flex items-center justify-center shadow-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a19.79 19.79 0 01-4.885-1.515.074.074 0 01-.015-.015c0-.32.09-.52.269-.711a.13.13 0 01.039-.016.127.127 0 01.048 0c.134.133.297.347.47.52.134.174.197.372.198.57 0 .173-.062.347-.198.52-.223.272-.594.589-1.075.808-.612.26-1.075.372-1.248.398-.174.013-.372-.024-.596-.223-.32-.3-.47-.589-.57-.761a36.58 36.58 0 01-.174-1.248c0-.52.208-1.248.57-1.666.297-.3.792-.733 1.388-1.19.372-.274.744-.553 1.04-.816.297-.262.57-.498.816-.733.243-.233.497-.51.67-.873.149-.297.208-.52.173-.712-.049-.29-.32-.467-.711-.467-.208 0-.416.012-.67.048-.223.024-.52.161-.83.42-.63.533-.868 1.463-.898 1.686-.03.224-.074.448-.118.67-.048.223-.197.398-.498.57-.298.149-.67.223-1.095.174-.424-.048-.792-.236-.995-.42-.197-.174-.394-.372-.596-.57l-.673-1.66c-.273-.54-.118-.916.198-1.165.273-.223.618-.372.94-.372.298 0 .57.149.768.372.209.223.348.64.448 1.094.099.447.099.867.05.994-.063.125-.272.298-.617.498-.374.224-.873.372-1.39.372-.534 0-.995-.212-1.307-.54-.372-.32-.64-.719-.71-.995-.06-.28-.04-.47.075-.645.208-.297.62-.847 1.196-1.595.57-.747 1.38-1.37 2.273-1.843.447-.234.84-.38 1.18-.488.372-.123.717-.197 1.01-.197.324 0 .62.087.873.273.273.174.52.399.743.673.224.274.37.574.448.94.074.347-.012.833-.348 1.293-.307.417-.816.772-1.268 1.094-.62.448-.967.994-1.04 1.462-.074.47-.087.994-.025 1.49.074.597.273 1.194.62 1.74.3.547.71.994 1.165 1.413.417.417.772.719 1.04.94.272.224.52.372.743.47.223.112.447.186.67.223.335.063.994-.037 1.843-1.016 1.074-1.273 1.612-3.074 1.612-4.414 0-.15-.012-.324-.025-.47z"/></svg>
+                            </div>
+                            <h3 class="font-heading text-2xl font-bold text-white mb-2">Agendá ahora</h3>
+                            <p class="text-gray-400">Te respondemos al instante para confirmar tu horario.</p>
+                        </div>
+                        <a href="https://wa.me/543564413859?text=Hola%20Piu%20Bella%2C%20quiero%20sacar%20turno%20para%20depilaci%C3%B3n.%20Mi%20nombre%20es%20..." target="_blank" rel="noopener noreferrer" class="btn-primary w-full py-4 bg-brand-600 text-white font-semibold text-lg rounded-xl shadow-lg hover:bg-brand-700 hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a19.79 19.79 0 01-4.885-1.515.074.074 0 01-.015-.015c0-.32.09-.52.269-.711a.13.13 0 01.039-.016.127.127 0 01.048 0c.134.133.297.347.47.52.134.174.197.372.198.57 0 .173-.062.347-.198.52-.223.272-.594.589-1.075.808-.612.26-1.075.372-1.248.398-.174.013-.372-.024-.596-.223-.32-.3-.47-.589-.57-.761a36.58 36.58 0 01-.174-1.248c0-.52.208-1.248.57-1.666.297-.3.792-.733 1.388-1.19.372-.274.744-.553 1.04-.816.297-.262.57-.498.816-.733.243-.233.497-.51.67-.873.149-.297.208-.52.173-.712-.049-.29-.32-.467-.711-.467-.208 0-.416.012-.67.048-.223.024-.52.161-.83.42-.63.533-.868 1.463-.898 1.686-.03.224-.074.448-.118.67-.048.223-.197.398-.498.57-.298.149-.67.223-1.095.174-.424-.048-.792-.236-.995-.42-.197-.174-.394-.372-.596-.57l-.673-1.66c-.273-.54-.118-.916.198-1.165.273-.223.618-.372.94-.372.298 0 .57.149.768.372.209.223.348.64.448 1.094.099.447.099.867.05.994-.063.125-.272.298-.617.498-.374.224-.873.372-1.39.372-.534 0-.995-.212-1.307-.54-.372-.32-.64-.719-.71-.995-.06-.28-.04-.47.075-.645.208-.297.62-.847 1.196-1.595.57-.747 1.38-1.37 2.273-1.843.447-.234.84-.38 1.18-.488.372-.123.717-.197 1.01-.197.324 0 .62.087.873.273.273.174.52.399.743.673.224.274.37.574.448.94.074.347-.012.833-.348 1.293-.307.417-.816.772-1.268 1.094-.62.448-.967.994-1.04 1.462-.074.47-.087.994-.025 1.49.074.597.273 1.194.62 1.74.3.547.71.994 1.165 1.413.417.417.772.719 1.04.94.272.224.52.372.743.47.223.112.447.186.67.223.335.063.994-.037 1.843-1.016 1.074-1.273 1.612-3.074 1.612-4.414 0-.15-.012-.324-.025-.47z"/></svg>
+                            Abrir WhatsApp y agendar
+                        </a>
+                        <div class="mt-6 grid grid-cols-3 gap-4 text-center">
+                            <div class="p-3 bg-white/5 rounded-xl">
+                                <p class="font-heading text-2xl font-bold text-brand-400">150+</p>
+                                <p class="text-xs text-gray-500">Reseñas 5⭐</p>
+                            </div>
+                            <div class="p-3 bg-white/5 rounded-xl">
+                                <p class="font-heading text-2xl font-bold text-brand-400">8+</p>
+                                <p class="text-xs text-gray-500">Años experiencia</p>
+                            </div>
+                            <div class="p-3 bg-white/5 rounded-xl">
+                                <p class="font-heading text-2xl font-bold text-brand-400">100%</p>
+                                <p class="text-xs text-gray-500">Higiene garantizada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-gray-400 py-12 px-4 sm:px-6 lg:px-8" role="contentinfo">
+        <div class="mx-auto max-w-7xl">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-500 to-brand-600 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.734-.988-2.386l-.548-.547z"/></svg>
+                        </div>
+                        <span class="font-heading text-xl font-bold text-white">Piu Bella</span>
+                    </div>
+                    <p class="text-sm leading-relaxed">Centro de estética especializado en depilación profesional. Piel suave, resultados duraderos y el cuidado que mereces en San Francisco, Córdoba.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Contacto</h4>
+                    <address class="not-italic text-sm space-y-2">
+                        <p class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-brand-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>San Francisco, Córdoba</p>
+                        <p class="flex items-center gap-2"><a href="https://wa.me/543564413859" target="_blank" rel="noopener noreferrer" class="hover:text-brand-400 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-green-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a19.79 19.79 0 01-4.885-1.515.074.074 0 01-.015-.015c0-.32.09-.52.269-.711a.13.13 0 01.039-.016.127.127 0 01.048 0c.134.133.297.347.47.52.134.174.197.372.198.57 0 .173-.062.347-.198.52-.223.272-.594.589-1.075.808-.612.26-1.075.372-1.248.398-.174.013-.372-.024-.596-.223-.32-.3-.47-.589-.57-.761a36.58 36.58 0 01-.174-1.248c0-.52.208-1.248.57-1.666.297-.3.792-.733 1.388-1.19.372-.274.744-.553 1.04-.816.297-.262.57-.498.816-.733.243-.233.497-.51.67-.873.149-.297.208-.52.173-.712-.049-.29-.32-.467-.711-.467-.208 0-.416.012-.67.048-.223.024-.52.161-.83.42-.63.533-.868 1.463-.898 1.686-.03.224-.074.448-.118.67-.048.223-.197.398-.498.57-.298.149-.67.223-1.095.174-.424-.048-.792-.236-.995-.42-.197-.174-.394-.372-.596-.57l-.673-1.66c-.273-.54-.118-.916.198-1.165.273-.223.618-.372.94-.372.298 0 .57.149.768.372.209.223.348.64.448 1.094.099.447.099.867.05.994-.063.125-.272.298-.617.498-.374.224-.873.372-1.39.372-.534 0-.995-.212-1.307-.54-.372-.32-.64-.719-.71-.995-.06-.28-.04-.47.075-.645.208-.297.62-.847 1.196-1.595.57-.747 1.38-1.37 2.273-1.843.447-.234.84-.38 1.18-.488.372-.123.717-.197 1.01-.197.324 0 .62.087.873.273.273.174.52.399.743.673.224.274.37.574.448.94.074.347-.012.833-.348 1.293-.307.417-.816.772-1.268 1.094-.62.448-.967.994-1.04 1.462-.074.47-.087.994-.025 1.49.074.597.273 1.194.62 1.74.3.547.71.994 1.165 1.413.417.417.772.719 1.04.94.272.224.52.372.743.47.223.112.447.186.67.223.335.063.994-.037 1.843-1.016 1.074-1.273 1.612-3.074 1.612-4.414 0-.15-.012-.324-.025-.47z"/></svg>+54 3564 41-3859</a></p>
+                    </address>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Horarios</h4>
+                    <dl class="text-sm space-y-2">
+                        <div class="flex justify-between"><dt>Lunes a Viernes</dt><dd class="text-white">9:00 - 20:00</dd></div>
+                        <div class="flex justify-between"><dt>Sábados</dt><dd class="text-white">9:00 - 14:00</dd></div>
+                        <div class="flex justify-between"><dt>Domingos</dt><dd class="text-white">Cerrado</dd></div>
+                    </dl>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-sm">&copy; 2024 Piu Bella Centro de Estética. Todos los derechos reservados.</p>
+                <div class="flex items-center gap-4">
+                    <a href="https://wa.me/543564413859" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-green-400 transition-colors" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.472.099-.174.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a19.79 19.79 0 01-4.885-1.515.074.074 0 01-.015-.015c0-.32.09-.52.269-.711a.13.13 0 01.039-.016.127.127 0 01.048 0c.134.133.297.347.47.52.134.174.197.372.198.57 0 .173-.062.347-.198.52-.223.272-.594.589-1.075.808-.612.26-1.075.372-1.248.398-.174.013-.372-.024-.596-.223-.32-.3-.47-.589-.57-.761a36.58 36.58 0 01-.174-1.248c0-.52.208-1.248.57-1.666.297-.3.792-.733 1.388-1.19.372-.274.744-.553 1.04-.816.297-.262.57-.498.816-.733.243-.233.497-.51.67-.873.149-.297.208-.52.173-.712-.049-.29-.32-.467-.711-.467-.208 0-.416.012-.67.048-.223.024-.52.161-.83.42-.63.533-.868 1.463-.898 1.686-.03.224-.074.448-.118.67-.048.223-.197.398-.498.57-.298.149-.67.223-1.095.174-.424-.048-.792-.236-.995-.42-.197-.174-.394-.372-.596-.57l-.673-1.66c-.273-.54-.118-.916.198-1.165.273-.223.618-.372.94-.372.298 0 .57.149.768.372.209.223.348.64.448 1.094.099.447.099.867.05.994-.063.125-.272.298-.617.498-.374.224-.873.372-1.39.372-.534 0-.995-.212-1.307-.54-.372-.32-.64-.719-.71-.995-.06-.28-.04-.47.075-.645.208-.297.62-.847 1.196-1.595.57-.747 1.38-1.37 2.273-1.843.447-.234.84-.38 1.18-.488.372-.123.717-.197 1.01-.197.324 0 .62.087.873.273.273.174.52.399.743.673.224.274.37.574.448.94.074.347-.012.833-.348 1.293-.307.417-.816.772-1.268 1.094-.62.448-.967.994-1.04 1.462-.074.47-.087.994-.025 1.49.074.597.273 1.194.62 1.74.3.547.71.994 1.165 1.413.417.417.772.719 1.04.94.272.224.52.372.743.47.223.112.447.186.67.223.335.063.994-.037 1.843-1.016 1.074-1.273 1.612-3.074 1.612-4.414 0-.15-.012-.324-.025-.47z"/></svg></a>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-brand-400 transition-colors" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-.127-.28-.254-.56-.38-.84-.126-.28-.253-.56-.38-.84-.126-.28-.253-.56-.38-.84-.127-.28-.254-.56-.38-.84-.127-.28-.254-.56-.38-.84-.127-.28-.254-.56-.38-.84-.127-.28-.254-.56-.38-.84zM12 6.865c-1.134 0-2.052.918-2.052 2.052s.918 2.052 2.052 2.052 2.052-.918 2.052-2.052-.918-2.052-2.052-2.052zm0 10.187c-3.475 0-6.3-2.824-6.3-6.3s2.825-6.3 6.3-6.3 6.3 2.824 6.3 6.3-2.825 6.3-6.3 6.3zm0-11.5c-2.871 0-5.2 2.329-5.2 5.2s2.329 5.2 5.2 5.2 5.2-2.329 5.2-5.2-2.329-5.2-5.2-5.2zm0 9.5c-2.371 0-4.3-1.929-4.3-4.3s1.929-4.3 4.3-4.3 4.3 1.929 4.3 4.3-1.929 4.3-4.3 4.3z"/></svg></a>
+                    <a href="https://www.google.com/maps/search/Piu+Bella+Centro+de+est%C3%A9tica+San+Francisco+C%C3%B3rdoba" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-accent-400 transition-colors" aria-label="Google Maps"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.querySelector('[aria-controls="mobile-menu"]');
+        const mobileMenu = document.getElementById('mobile-menu');
+        let isOpen = false;
+
+        menuBtn?.addEventListener('click', () => {
+            isOpen = !isOpen;
+            mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', isOpen);
+            menuBtn.innerHTML = isOpen
+                ? '<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>'
+                : '<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>';
+        });
+
+        // Close mobile menu on link click
+        mobileMenu?.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                isOpen = false;
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>';
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                    window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Header scroll effect
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md', 'bg-white/98');
+            } else {
+                header.classList.remove('shadow-md', 'bg-white/98');
+            }
+        });
+    </script>
+</body>
+</html>
